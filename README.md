@@ -3,8 +3,7 @@
 **Curso:** Instrumentación Biomédica III  
 **Escuela:** Ingeniería Biomédica  
 **Docente:** Dra. María Elisia Armas Alvarado  
-**Grupo / Código:** [Tu grupo, ej. G08]  
-**Resistencia asignada (R1 = R2):** [Tu valor, ej. 10 kΩ]
+
 
 ## Descripción
 Archivos de simulación en LTspice correspondientes a la respuesta en frecuencia de un filtro activo pasa-bajos Sallen-Key de segundo orden para el filtrado de bioseñales.
